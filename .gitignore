@@ -1,0 +1,38 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.log
+
+.DS_Store
+
+# Test binary
+*.test
+
+# Coverage
+*.out
+
+# Go workspace file
+go.work
+go.work.sum
+.idea/
+.env
+/log
+*.toml
+.vscode/
+*.swo
+*.swp
+nohup.out
+
+# Test generation sandbox
+/test-sandbox/
+# Case-level audit reports (kept locally, not committed)
+*_report.md
+# Local personal tool settings (not committed)
+#
+
+# Python bytecode cache
+__pycache__/
+*.pyc

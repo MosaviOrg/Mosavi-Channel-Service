@@ -1,0 +1,26 @@
+[
+  {
+    "kind": 4001,
+    "tags": [
+      ["p", "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51"],
+      ["msg_type", "10"]
+    ],
+    "content": "{\"type\":\"channelDissolved\",\"info\":{\"username\":\"\",\"operatorUsername\":\"\"}}"
+  },
+  {
+    "kind": 4001,
+    "tags": [
+      ["p", "a1c92ccfc6a049ef670fa170daba3c5b82b5c019a26c2d1cce6940eb198b7983"],
+      ["msg_type", "10"]
+    ],
+    "content": "{\"type\":\"channelDissolved\",\"info\":{\"username\":\"\",\"operatorUsername\":\"\"}}"
+  },
+  {
+    "kind": 4001,
+    "tags": [
+      ["p", "b64fb364887658f3a2e599ccea76aafb6dbc6290736459cddbf45e43260fda84"],
+      ["msg_type", "10"]
+    ],
+    "content": "{\"type\":\"channelDissolved\",\"info\":{\"username\":\"\",\"operatorUsername\":\"\"}}"
+  }
+]

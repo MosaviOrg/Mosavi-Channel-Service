@@ -1,0 +1,49 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "page": 1,
+    "pageSize": 20,
+    "hasMore": false,
+    "list": [
+      {
+        "pubkey": "2222222222222222222222222222222222222222222222222222222222222222",
+        "role": "member",
+        "isHidden": false,
+        "alias": "marco",
+        "name": "Bo",
+        "avatar": "av_m2",
+        "matchedHighlights": [
+          {
+            "field": "alias",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pubkey": "4444444444444444444444444444444444444444444444444444444444444444",
+        "role": "member",
+        "isHidden": true,
+        "alias": "marble",
+        "name": "Ca",
+        "avatar": "av_h",
+        "matchedHighlights": [
+          {
+            "field": "alias",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

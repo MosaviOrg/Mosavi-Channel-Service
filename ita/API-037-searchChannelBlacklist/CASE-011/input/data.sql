@@ -1,0 +1,1 @@
+-- no seed (missing Pubkey header → 7404)

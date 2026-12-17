@@ -1,0 +1,16 @@
+-- Initial data: one channel already exists, the caller is the channel owner,
+-- The channel has a historical transfer with status='accepted' (resolved_at already set)
+INSERT INTO channels (id, name, description, avatar_url, announcement, owner_pubkey)
+VALUES ('6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2', 'Photography Lovers', 'Share photography work and tips', 'https://cdn.example.com/avatars/ch-1.png', '', '2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51');
+INSERT INTO channel_members (channel_id, pubkey, channel_seq, is_hidden)
+VALUES ('6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2', '2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51', 1, FALSE);
+INSERT INTO channel_member_traits (channel_id, pubkey, trait_category, trait_type, trait_level, operator_pubkey)
+VALUES ('6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2', '2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51', 'role', 'owner', 0, '2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51');
+-- Historical accepted transfer (resolved_at fixed timestamp, to verify disband does not rewrite)
+INSERT INTO channel_transfers (id, transfer_id, channel_id, from_pubkey, to_pubkey, status, expires_at, resolved_at)
+VALUES (100, '00000000-0000-4000-8000-000000000100', '6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2', 'd336623aa8f88be69dfd57f80d5458866071a6bfbf0b561f75d16ffb7149b9f7', '2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51', 'accepted', '2024-01-01 00:00:00+00', '2024-01-01 00:00:00+00');
+-- Notification seed: the notifications for both sides corresponding to the historical accepted transfer (status_info=accepted), verify disband does not rewrite
+INSERT INTO channel_notifications (notice_id, channel_id, pubkey, notice_type, content, status_info, created_at)
+VALUES ('aaaaaaaa-0000-4000-8000-000000000100', '6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2', '2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51', 'owner_transfer', '{"channelId":"6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2","applyId":"00000000-0000-4000-8000-000000000100","fromOwnerPubkey":"d336623aa8f88be69dfd57f80d5458866071a6bfbf0b561f75d16ffb7149b9f7","toOwnerPubkey":"2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51","status":"pending","createdAt":1700000000000,"expiredAt":1700604800000}'::jsonb, '{"status":"accepted","resolvedAt":1700000100000}'::jsonb, 1700000000000);
+INSERT INTO channel_notifications (notice_id, channel_id, pubkey, notice_type, content, status_info, created_at)
+VALUES ('bbbbbbbb-0000-4000-8000-000000000100', '6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2', 'd336623aa8f88be69dfd57f80d5458866071a6bfbf0b561f75d16ffb7149b9f7', 'owner_transfer', '{"channelId":"6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2","applyId":"00000000-0000-4000-8000-000000000100","fromOwnerPubkey":"d336623aa8f88be69dfd57f80d5458866071a6bfbf0b561f75d16ffb7149b9f7","toOwnerPubkey":"2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51","status":"pending","createdAt":1700000000000,"expiredAt":1700604800000}'::jsonb, '{"status":"accepted","resolvedAt":1700000100000}'::jsonb, 1700000000000);

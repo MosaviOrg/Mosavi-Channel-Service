@@ -1,0 +1,2 @@
+-- Initial data: channels row not preset → the locked liveness check has no hit → 7603
+-- no seed

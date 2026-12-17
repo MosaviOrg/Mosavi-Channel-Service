@@ -1,0 +1,1 @@
+-- E2E: built step by step via the CreateChannel/InviteMembers/AddAdmins APIs, no preset tables

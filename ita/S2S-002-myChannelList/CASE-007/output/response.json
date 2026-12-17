@@ -1,0 +1,27 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "page": 1,
+    "pageSize": 20,
+    "hasMore": false,
+    "maxUpdatedAt": 1721000000000,
+    "metadataList": [
+      {
+        "channelId": "7007700770077007700770077007700770077007700770077007700770077007",
+        "name": "Member Count Only Changed Channel",
+        "description": "",
+        "avatar": "",
+        "announcement": "",
+        "memberCount": 3,
+        "publicSearchEnabled": true,
+        "allMuted": false,
+        "disbanded": false,
+        "createdAt": 1714000000000,
+        "updatedAt": 1721000000000,
+        "linkCode": "ch_case007aaaaa"
+      }
+    ],
+    "memberList": []
+  }
+}

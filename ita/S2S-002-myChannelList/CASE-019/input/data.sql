@@ -1,0 +1,1 @@
+-- CASE-019 (pageSize=1001 -> 7400): binding max=1000, intercepted by controller validation, DB is not queried, no seed.

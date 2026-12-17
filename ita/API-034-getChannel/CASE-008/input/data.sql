@@ -1,0 +1,2 @@
+-- Intercepted by controller-layer channelId validation, does not enter service / repo
+-- no seed

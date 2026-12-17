@@ -1,0 +1,16 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "list": [
+      {
+        "pubkey": "3333333333333333333333333333333333333333333333333333333333333333",
+        "name": "",
+        "avatar": ""
+      }
+    ],
+    "limit": 2,
+    "hasMore": false,
+    "nextCursor": null
+  }
+}

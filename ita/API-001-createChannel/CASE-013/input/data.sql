@@ -1,0 +1,2 @@
+-- Initial data: system config exists
+-- no seed

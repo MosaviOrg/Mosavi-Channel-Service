@@ -1,0 +1,1 @@
+-- Read-only: no DB write assertions

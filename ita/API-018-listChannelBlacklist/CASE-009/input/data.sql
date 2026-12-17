@@ -1,0 +1,3 @@
+-- Initial data: channels / channel_blacklist (caller has no role trait)
+INSERT INTO channels (id, name, description, avatar_url, announcement, owner_pubkey, is_muted, is_searchable) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', '', '', '', '', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', false, false);
+INSERT INTO channel_blacklist (channel_id, pubkey, operator_pubkey) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', '1111111111111111111111111111111111111111111111111111111111111111', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa');

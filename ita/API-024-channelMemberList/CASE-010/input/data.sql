@@ -1,0 +1,1 @@
+-- no seed (role enum out of range, QueryParser binding fails → 7400)

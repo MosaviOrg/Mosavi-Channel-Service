@@ -1,0 +1,66 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "metadata": {
+      "channelId": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "name": "Test Channel - Public",
+      "description": "Public channel description",
+      "avatar": "",
+      "announcement": "",
+      "memberCount": 4,
+      "publicSearchEnabled": true,
+      "allMuted": false,
+      "disbanded": false,
+      "createdAt": 0,
+      "updatedAt": 0,
+      "linkCode": "ch_testlinkc016"
+    },
+    "memberList": [
+      {
+        "channelId": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "pubkey": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+        "role": "owner",
+        "isHidden": false,
+        "joinedAt": 0,
+        "alias": "",
+        "updatedAt": 0,
+        "name": "",
+        "avatar": ""
+      },
+      {
+        "channelId": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "pubkey": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "role": "admin",
+        "isHidden": false,
+        "joinedAt": 0,
+        "alias": "Ann",
+        "updatedAt": 0,
+        "name": "",
+        "avatar": ""
+      },
+      {
+        "channelId": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "pubkey": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "role": "admin",
+        "isHidden": false,
+        "joinedAt": 0,
+        "alias": "Zoe",
+        "updatedAt": 0,
+        "name": "",
+        "avatar": ""
+      },
+      {
+        "channelId": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "role": "member",
+        "isHidden": false,
+        "joinedAt": 0,
+        "alias": "",
+        "updatedAt": 0,
+        "name": "",
+        "avatar": ""
+      }
+    ]
+  }
+}

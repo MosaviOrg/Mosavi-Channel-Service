@@ -1,0 +1,2 @@
+-- Initial data: none (header validation comes first, missing Pubkey -> 7404)
+-- no seed

@@ -1,0 +1,2 @@
+-- Initial data: caller has no notifications at all
+-- no seed

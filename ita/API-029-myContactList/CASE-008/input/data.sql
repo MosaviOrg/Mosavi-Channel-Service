@@ -1,0 +1,2 @@
+-- Initial data: none (header validation comes first, unrelated to DB state)
+-- no seed

@@ -1,0 +1,19 @@
+[
+  {
+    "category": "channel-chat",
+    "data": {
+      "action": "updateMetadata",
+      "data": {
+        "metadata": {
+          "channelId": "6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2",
+          "memberCount": 0,
+          "disbanded": true
+        }
+      }
+    },
+    "_receivers": [
+      "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51",
+      "a1c92ccfc6a049ef670fa170daba3c5b82b5c019a26c2d1cce6940eb198b7983"
+    ]
+  }
+]

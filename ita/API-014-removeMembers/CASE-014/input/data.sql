@@ -1,0 +1,2 @@
+-- Initial data: none (the max=1000 binding is intercepted in the precondition stage)
+-- no seed

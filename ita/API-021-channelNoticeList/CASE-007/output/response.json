@@ -1,0 +1,24 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "unreadCount": 0,
+    "notices": [
+      {
+        "noticeId": "notice-20260520-001",
+        "noticeType": "owner_transfer",
+        "content": {
+          "channelId": "6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2",
+          "applyId": "c-apply-20260520-001",
+          "fromOwnerPubkey": "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51",
+          "fromName": "",
+          "toOwnerPubkey": "a1c92ccfc6a049ef670fa170daba3c5b82b5c019a26c2d1cce6940eb198b7983",
+          "toName": "",
+          "status": "pending",
+          "createdAt": 1774239600000,
+          "expiredAt": 1774243200000
+        }
+      }
+    ]
+  }
+}

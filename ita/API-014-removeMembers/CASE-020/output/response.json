@@ -1,0 +1,25 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "succeeded": [
+      "cde17ba2b55662d12e5725e6c3843f2358918727c06d2bf8d9100e5a6b5f8ddc",
+      "e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2"
+    ],
+    "failed": [],
+    "metadata": {
+      "channelId": "6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2",
+      "name": "Photography Lovers",
+      "description": "Share photography work and tips",
+      "avatar": "https://cdn.example.com/avatars/ch-1.png",
+      "announcement": "",
+      "memberCount": 1,
+      "publicSearchEnabled": false,
+      "allMuted": false,
+      "disbanded": false,
+      "createdAt": 0,
+      "updatedAt": 0,
+      "linkCode": ""
+    }
+  }
+}

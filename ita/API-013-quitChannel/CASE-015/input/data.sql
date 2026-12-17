@@ -1,0 +1,1 @@
+-- E2E: CreateChannel->InviteMembers->permission_deny INSERT->QuitChannel->JoinChannel->QuitChannel, no tables preset

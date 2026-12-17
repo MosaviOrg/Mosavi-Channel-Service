@@ -1,0 +1,2 @@
+-- E2E: built step by step through the CreateChannel -> InviteMembers -> QuitChannel -> GetChannel endpoints, no tables preset
+-- no seed

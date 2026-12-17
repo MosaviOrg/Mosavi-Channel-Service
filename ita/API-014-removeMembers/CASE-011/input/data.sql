@@ -1,0 +1,3 @@
+-- service layer mock CASE: mock GetActiveChannelByIDWithLockTx returns (nil, nil) -> ChannelNotFound(7603)
+-- Does not take the integration path, no seed
+-- no seed

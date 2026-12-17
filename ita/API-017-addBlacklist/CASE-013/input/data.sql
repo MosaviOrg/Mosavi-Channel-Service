@@ -1,0 +1,2 @@
+-- service-mock CASE (mock channel_blacklist INSERT throws an error -> 7502, verify rollback + no push sent): does not take the integration path
+-- no seed

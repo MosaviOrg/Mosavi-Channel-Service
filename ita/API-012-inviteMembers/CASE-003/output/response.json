@@ -1,0 +1,22 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "succeeded": [],
+    "failed": [],
+    "metadata": {
+      "channelId": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "name": "Photography Lovers",
+      "description": "",
+      "avatar": "",
+      "announcement": "",
+      "memberCount": 1,
+      "publicSearchEnabled": false,
+      "allMuted": false,
+      "disbanded": false,
+      "createdAt": 0,
+      "updatedAt": 0,
+      "linkCode": ""
+    }
+  }
+}

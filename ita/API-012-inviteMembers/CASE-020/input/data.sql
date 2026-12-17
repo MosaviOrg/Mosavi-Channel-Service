@@ -1,0 +1,27 @@
+-- The caller has left (left_at set on the member row, role deleted) -> 7640
+
+INSERT INTO system_config (id, member_limit) VALUES (1, 10)
+  ON CONFLICT (id) DO UPDATE SET member_limit = EXCLUDED.member_limit;
+
+INSERT INTO channels (id, name, owner_pubkey, default_anonymous)
+VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc',
+        'Photography Lovers',
+        'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb',
+        FALSE);
+
+-- the channel owner is someone else (bbbb...)
+INSERT INTO channel_members (channel_id, pubkey, channel_seq, is_hidden, alias)
+VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc',
+        'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb',
+        1, FALSE, '');
+
+INSERT INTO channel_member_traits (channel_id, pubkey, trait_category, trait_type, trait_level, operator_pubkey)
+VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc',
+        'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb',
+        'role', 'owner', 0,
+        'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb');
+
+INSERT INTO channel_members (channel_id, pubkey, channel_seq, is_hidden, alias, left_at)
+VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc',
+        'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',
+        2, FALSE, '', NOW() - INTERVAL '1 hour');

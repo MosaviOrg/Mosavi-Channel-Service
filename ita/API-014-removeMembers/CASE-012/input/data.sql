@@ -1,0 +1,2 @@
+-- service layer mock CASE: mock DeactivateMemberTx throws an error -> 7502
+-- no seed

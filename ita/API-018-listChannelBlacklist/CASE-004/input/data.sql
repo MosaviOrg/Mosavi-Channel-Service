@@ -1,0 +1,3 @@
+-- Initial data: channels / channel_member_traits (caller=owner) / channel_blacklist (no rows for this channel)
+INSERT INTO channels (id, name, description, avatar_url, announcement, owner_pubkey, is_muted, is_searchable) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', '', '', '', '', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', false, false);
+INSERT INTO channel_member_traits (channel_id, pubkey, trait_category, trait_type, trait_level, operator_pubkey) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'role', 'owner', 0, 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa');

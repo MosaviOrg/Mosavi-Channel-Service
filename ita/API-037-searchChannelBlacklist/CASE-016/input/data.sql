@@ -1,0 +1,10 @@
+-- CASE-016: keyword contains the LIKE wildcard `_`, verifies literal matching via ESCAPE at the repo layer.
+-- name='a_c' (pkB1) should hit, name='axc' (pkB2) should not hit -- if `_` is not escaped and is treated as a wildcard,
+-- then `%a_c%` would also hit 'axc', and the assertion (pkB1 only) would fail. The blacklist searches name only.
+INSERT INTO channels (id, name, description, avatar_url, announcement, owner_pubkey, is_muted, is_searchable) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', 'API-037', '', '', '', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', false, false);
+INSERT INTO channel_members (channel_id, pubkey, channel_seq, is_hidden, alias) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 1, false, 'owner');
+INSERT INTO channel_member_traits (channel_id, pubkey, trait_category, trait_type, trait_level, operator_pubkey) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'role', 'owner', 0, 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa');
+INSERT INTO channel_blacklist (channel_id, pubkey, operator_pubkey) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', 'dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa');
+INSERT INTO channel_blacklist (channel_id, pubkey, operator_pubkey) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', 'ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa');
+INSERT INTO mosavi_user.user_profile (pubkey, name, avatar) VALUES ('dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd', 'a_c', 'av_b1');
+INSERT INTO mosavi_user.user_profile (pubkey, name, avatar) VALUES ('ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff', 'axc', 'av_b2');

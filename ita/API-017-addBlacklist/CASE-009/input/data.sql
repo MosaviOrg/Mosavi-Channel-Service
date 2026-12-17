@@ -1,0 +1,2 @@
+-- Initial data: none (min=1 binding intercepts in the precondition validation stage)
+-- no seed

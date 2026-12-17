@@ -1,0 +1,22 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "memberList": [
+      {
+        "channelId": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "pubkey": "4444444444444444444444444444444444444444444444444444444444444444",
+        "role": "member",
+        "isHidden": true,
+        "joinedAt": 0,
+        "alias": "hidden1",
+        "updatedAt": 0,
+        "name": "",
+        "avatar": ""
+      }
+    ],
+    "limit": 20,
+    "hasMore": false,
+    "nextCursor": null
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "memberList": [
+      {
+        "channelId": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "pubkey": "1111111111111111111111111111111111111111111111111111111111111111",
+        "role": "member",
+        "isHidden": false,
+        "joinedAt": 0,
+        "alias": "老王",
+        "updatedAt": 0,
+        "name": "",
+        "avatar": ""
+      }
+    ],
+    "limit": 20,
+    "hasMore": false,
+    "nextCursor": null
+  }
+}

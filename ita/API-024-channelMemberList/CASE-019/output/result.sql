@@ -1,0 +1,1 @@
+-- Read-only query: no DB writes, assertions are on the response (result.sql is not read)

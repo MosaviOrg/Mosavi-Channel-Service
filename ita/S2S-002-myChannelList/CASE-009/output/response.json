@@ -1,0 +1,118 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "page": 1,
+    "pageSize": 20,
+    "hasMore": false,
+    "maxUpdatedAt": 1720000040000,
+    "metadataList": [
+      {
+        "channelId": "1111111111111111111111111111111111111111111111111111111111111111",
+        "name": "Left Channel",
+        "description": "",
+        "avatar": "",
+        "announcement": "",
+        "memberCount": 0,
+        "publicSearchEnabled": true,
+        "allMuted": false,
+        "disbanded": false,
+        "createdAt": 1718000000000,
+        "updatedAt": 1720000010000,
+        "linkCode": ""
+      },
+      {
+        "channelId": "2222222222222222222222222222222222222222222222222222222222222222",
+        "name": "Removed Channel",
+        "description": "",
+        "avatar": "",
+        "announcement": "",
+        "memberCount": 0,
+        "publicSearchEnabled": true,
+        "allMuted": false,
+        "disbanded": false,
+        "createdAt": 1718000000000,
+        "updatedAt": 1720000020000,
+        "linkCode": ""
+      },
+      {
+        "channelId": "3333333333333333333333333333333333333333333333333333333333333333",
+        "name": "Blacklisted Channel",
+        "description": "",
+        "avatar": "",
+        "announcement": "",
+        "memberCount": 0,
+        "publicSearchEnabled": true,
+        "allMuted": false,
+        "disbanded": false,
+        "createdAt": 1718000000000,
+        "updatedAt": 1720000030000,
+        "linkCode": ""
+      },
+      {
+        "channelId": "4444444444444444444444444444444444444444444444444444444444444444",
+        "name": "Old Detached Channel",
+        "description": "",
+        "avatar": "",
+        "announcement": "",
+        "memberCount": 0,
+        "publicSearchEnabled": true,
+        "allMuted": false,
+        "disbanded": false,
+        "createdAt": 1718000000000,
+        "updatedAt": 1720000040000,
+        "linkCode": ""
+      }
+    ],
+    "memberList": [
+      {
+        "channelId": "1111111111111111111111111111111111111111111111111111111111111111",
+        "pubkey": "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51",
+        "role": "member",
+        "isHidden": false,
+        "joinedAt": 1719000000000,
+        "alias": "",
+        "updatedAt": 1720000001000,
+        "name": "",
+        "avatar": "",
+        "state": "left"
+      },
+      {
+        "channelId": "2222222222222222222222222222222222222222222222222222222222222222",
+        "pubkey": "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51",
+        "role": "member",
+        "isHidden": false,
+        "joinedAt": 1719000000000,
+        "alias": "",
+        "updatedAt": 1720000002000,
+        "name": "",
+        "avatar": "",
+        "state": "removed"
+      },
+      {
+        "channelId": "3333333333333333333333333333333333333333333333333333333333333333",
+        "pubkey": "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51",
+        "role": "member",
+        "isHidden": false,
+        "joinedAt": 1719000000000,
+        "alias": "",
+        "updatedAt": 1720000003000,
+        "name": "",
+        "avatar": "",
+        "state": "blocked"
+      },
+      {
+        "channelId": "4444444444444444444444444444444444444444444444444444444444444444",
+        "pubkey": "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51",
+        "role": "member",
+        "isHidden": false,
+        "joinedAt": 1719000000000,
+        "alias": "",
+        "updatedAt": 1720000004000,
+        "name": "",
+        "avatar": "",
+        "state": "left"
+      }
+    ]
+  }
+}

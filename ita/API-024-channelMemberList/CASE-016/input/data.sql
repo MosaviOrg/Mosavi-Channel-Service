@@ -1,0 +1,1 @@
+-- E2E: CreateChannel→InviteMembers(100)→AddAdmins→RemoveAdmins→RemoveMembers→ChannelMemberList, no preset tables

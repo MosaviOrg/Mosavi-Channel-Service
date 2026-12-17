@@ -1,0 +1,26 @@
+{
+  "memberList": [
+    {
+      "channelId": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "pubkey": "1111111111111111111111111111111111111111111111111111111111111111",
+      "role": "member",
+      "isHidden": false,
+      "joinedAt": 0,
+      "alias": "",
+      "updatedAt": 0,
+      "name": "",
+      "avatar": ""
+    },
+    {
+      "channelId": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "pubkey": "2222222222222222222222222222222222222222222222222222222222222222",
+      "role": "member",
+      "isHidden": false,
+      "joinedAt": 0,
+      "alias": "",
+      "updatedAt": 0,
+      "name": "",
+      "avatar": ""
+    }
+  ]
+}

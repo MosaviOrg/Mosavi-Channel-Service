@@ -1,0 +1,37 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "page": 2,
+    "pageSize": 2,
+    "hasMore": true,
+    "maxUpdatedAt": 1720000060000,
+    "metadataList": [],
+    "memberList": [
+      {
+        "channelId": "f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1",
+        "pubkey": "1111111111111111111111111111111111111111111111111111111111111111",
+        "role": "admin",
+        "isHidden": false,
+        "joinedAt": 1718000000000,
+        "alias": "",
+        "updatedAt": 1720000030000,
+        "name": "",
+        "avatar": "",
+        "state": "joined"
+      },
+      {
+        "channelId": "f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2",
+        "pubkey": "2222222222222222222222222222222222222222222222222222222222222222",
+        "role": "member",
+        "isHidden": false,
+        "joinedAt": 1718000000000,
+        "alias": "Enthusiastic W",
+        "updatedAt": 1720000040000,
+        "name": "",
+        "avatar": "",
+        "state": "joined"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "memberList": [
+      {
+        "channelId": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "role": "owner",
+        "isHidden": false,
+        "joinedAt": 0,
+        "alias": "owner",
+        "updatedAt": 0,
+        "name": "",
+        "avatar": ""
+      },
+      {
+        "channelId": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "pubkey": "2222222222222222222222222222222222222222222222222222222222222222",
+        "role": "member",
+        "isHidden": false,
+        "joinedAt": 0,
+        "alias": "member2",
+        "updatedAt": 0,
+        "name": "",
+        "avatar": ""
+      }
+    ],
+    "limit": 20,
+    "hasMore": false,
+    "nextCursor": null
+  }
+}

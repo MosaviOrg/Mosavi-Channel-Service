@@ -1,0 +1,1 @@
+-- service-mock: mock UpsertRoleTraitTx throws an error, data.sql is not read

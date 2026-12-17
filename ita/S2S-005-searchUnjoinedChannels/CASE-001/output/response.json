@@ -1,0 +1,28 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "page": 2,
+    "pageSize": 20,
+    "hasMore": false,
+    "list": [
+      {
+        "channelId": "1515151515151515151515151515151515151515151515151515151515151515",
+        "name": "Mosavi 21",
+        "avatar": "",
+        "memberCount": 2,
+        "matchedHighlights": [
+          {
+            "field": "name",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "page": 1,
+    "pageSize": 20,
+    "hasMore": false,
+    "maxUpdatedAt": 1719000000000,
+    "metadataList": [
+      {
+        "channelId": "6006600660066006600660066006600660066006600660066006600660066006",
+        "name": "Disbanded Channel X",
+        "description": "",
+        "avatar": "",
+        "announcement": "",
+        "memberCount": 0,
+        "publicSearchEnabled": true,
+        "allMuted": false,
+        "disbanded": true,
+        "createdAt": 1718000000000,
+        "updatedAt": 1719000000000,
+        "linkCode": ""
+      }
+    ],
+    "memberList": [
+      {
+        "channelId": "6006600660066006600660066006600660066006600660066006600660066006",
+        "pubkey": "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51",
+        "role": "member",
+        "isHidden": false,
+        "joinedAt": 1718000000000,
+        "alias": "",
+        "updatedAt": 1718500000000,
+        "name": "",
+        "avatar": "",
+        "state": "joined"
+      }
+    ]
+  }
+}

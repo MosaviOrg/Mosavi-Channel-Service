@@ -1,0 +1,9 @@
+-- Initial data: E2E (built step by step via APIs, no preset tables)
+-- The sibling API-017(AddBlacklist) has not landed
+-- seed the channel_blacklist table directly in place of the AddBlacklist precondition API, channels + owner role trait are also preset,
+-- the rest follows the E2E list query assertions (DB count + query response consistent).
+INSERT INTO channels (id, name, description, avatar_url, announcement, owner_pubkey, is_muted, is_searchable) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', '', '', '', '', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', false, false);
+INSERT INTO channel_member_traits (channel_id, pubkey, trait_category, trait_type, trait_level, operator_pubkey) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'role', 'owner', 0, 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa');
+INSERT INTO channel_blacklist (channel_id, pubkey, operator_pubkey) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', '1111111111111111111111111111111111111111111111111111111111111111', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa');
+INSERT INTO channel_blacklist (channel_id, pubkey, operator_pubkey) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', '2222222222222222222222222222222222222222222222222222222222222222', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa');
+INSERT INTO channel_blacklist (channel_id, pubkey, operator_pubkey) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', '3333333333333333333333333333333333333333333333333333333333333333', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa');

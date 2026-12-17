@@ -1,0 +1,3 @@
+-- Initial data: no relevant channel_invite_links rows.
+-- Query ch_nonexist123 -> step 1 misses -> 7604 (does not distinguish "Does not exist / revoked").
+-- no seed

@@ -1,0 +1,10 @@
+{
+  "kind": 4001,
+  "created_at": 0,
+  "tags": [
+    ["p", "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"],
+    ["msg_type", "10"],
+    ["nonce", "0000000000"]
+  ],
+  "content": "{\"type\":\"channelAdminAdded\",\"info\":{\"ownerPubkey\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"admins\":[{\"username\":\"u_11111111\",\"pubkey\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"username\":\"u_22222222\",\"pubkey\":\"2222222222222222222222222222222222222222222222222222222222222222\"}]}}"
+}

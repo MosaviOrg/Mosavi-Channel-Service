@@ -1,0 +1,10 @@
+[
+  {
+    "kind": 4001,
+    "tags": [
+      ["p", "6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2"],
+      ["msg_type", "10"]
+    ],
+    "content": "{\"type\":\"channelOwnerTransferred\",\"info\":{\"username\":\"\",\"operatorUsername\":\"\"}}"
+  }
+]

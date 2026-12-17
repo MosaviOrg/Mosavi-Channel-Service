@@ -1,0 +1,10 @@
+{
+  "kind": 4001,
+  "created_at": 0,
+  "tags": [
+    ["p", "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"],
+    ["msg_type", "10"],
+    ["nonce", "0000000000"]
+  ],
+  "content": "{\"type\":\"channelPreviewJoinedAnon\",\"info\":{}}"
+}

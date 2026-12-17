@@ -1,0 +1,1 @@
+-- service-mock: DB assertions are done inline in the test function (result.sql is not read)

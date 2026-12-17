@@ -1,0 +1,18 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "page": 1,
+    "pageSize": 20,
+    "hasMore": false,
+    "list": [
+      {
+        "pubkey": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+        "name": "",
+        "avatar": "",
+        "blockedAt": 0,
+        "matchedHighlights": []
+      }
+    ]
+  }
+}

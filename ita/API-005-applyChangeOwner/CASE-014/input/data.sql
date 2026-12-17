@@ -1,0 +1,2 @@
+-- service-mock CASE: mock injection, no DB precondition
+-- no seed

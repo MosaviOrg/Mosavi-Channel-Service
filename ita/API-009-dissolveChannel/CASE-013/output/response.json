@@ -1,0 +1,20 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "metadata": {
+      "channelId": "6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2",
+      "name": "Photography Lovers",
+      "description": "Share photography work and tips",
+      "avatar": "https://cdn.example.com/avatars/ch-1.png",
+      "announcement": "",
+      "memberCount": 0,
+      "publicSearchEnabled": false,
+      "allMuted": false,
+      "disbanded": true,
+      "createdAt": 0,
+      "updatedAt": 0,
+      "linkCode": ""
+    }
+  }
+}

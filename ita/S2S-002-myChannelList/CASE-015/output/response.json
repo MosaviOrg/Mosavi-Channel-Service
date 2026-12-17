@@ -1,0 +1,80 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "page": 1,
+    "pageSize": 5,
+    "hasMore": true,
+    "maxUpdatedAt": 1720000060000,
+    "metadataList": [
+      {
+        "channelId": "f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1",
+        "name": "Paged Channel P1",
+        "description": "",
+        "avatar": "",
+        "announcement": "",
+        "memberCount": 3,
+        "publicSearchEnabled": true,
+        "allMuted": false,
+        "disbanded": false,
+        "createdAt": 1718000000000,
+        "updatedAt": 1720000010000,
+        "linkCode": ""
+      },
+      {
+        "channelId": "f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2",
+        "name": "Paged Channel P2",
+        "description": "",
+        "avatar": "",
+        "announcement": "",
+        "memberCount": 3,
+        "publicSearchEnabled": true,
+        "allMuted": false,
+        "disbanded": false,
+        "createdAt": 1718000000000,
+        "updatedAt": 1720000020000,
+        "linkCode": ""
+      },
+      {
+        "channelId": "f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3",
+        "name": "Paged Channel P3",
+        "description": "",
+        "avatar": "",
+        "announcement": "",
+        "memberCount": 3,
+        "publicSearchEnabled": true,
+        "allMuted": false,
+        "disbanded": false,
+        "createdAt": 1718000000000,
+        "updatedAt": 1720000050000,
+        "linkCode": ""
+      }
+    ],
+    "memberList": [
+      {
+        "channelId": "f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1",
+        "pubkey": "1111111111111111111111111111111111111111111111111111111111111111",
+        "role": "admin",
+        "isHidden": false,
+        "joinedAt": 1718000000000,
+        "alias": "",
+        "updatedAt": 1720000030000,
+        "name": "",
+        "avatar": "",
+        "state": "joined"
+      },
+      {
+        "channelId": "f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2",
+        "pubkey": "2222222222222222222222222222222222222222222222222222222222222222",
+        "role": "member",
+        "isHidden": false,
+        "joinedAt": 1718000000000,
+        "alias": "Enthusiastic W",
+        "updatedAt": 1720000040000,
+        "name": "",
+        "avatar": "",
+        "state": "joined"
+      }
+    ]
+  }
+}

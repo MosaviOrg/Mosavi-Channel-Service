@@ -1,0 +1,19 @@
+[
+  {
+    "category": "channel-chat",
+    "data": {
+      "action": "transferOwner",
+      "data": {
+        "channelId": "6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2",
+        "applyId": "00000000-0000-4000-8000-000000000100",
+        "targetPubkey": "a1c92ccfc6a049ef670fa170daba3c5b82b5c019a26c2d1cce6940eb198b7983",
+        "expiredAt": 1774243200000,
+        "status": "canceled"
+      }
+    },
+    "_receivers": [
+      "a1c92ccfc6a049ef670fa170daba3c5b82b5c019a26c2d1cce6940eb198b7983",
+      "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51"
+    ]
+  }
+]

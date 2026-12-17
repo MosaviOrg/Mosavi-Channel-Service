@@ -1,0 +1,6 @@
+{
+  "_note": "Placeholder: the assertions of this E2E case are done inline in the test function (LookupJSONValue / DB queries) and this file is not read by AssertResponseBody; the content below only illustrates the normal response structure of 019 removeBlacklist.",
+  "code": 0,
+  "msg": "Success",
+  "data": {}
+}

@@ -1,0 +1,1 @@
+-- E2E: CreateChannel->InviteMembers->AddAdmins->RemoveMembers(leaving on behalf)->RemoveAdmins, no preset tables

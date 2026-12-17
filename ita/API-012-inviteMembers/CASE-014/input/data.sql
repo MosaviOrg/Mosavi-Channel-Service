@@ -1,0 +1,2 @@
+-- service-mock: the mock function does not read data.sql
+-- no seed

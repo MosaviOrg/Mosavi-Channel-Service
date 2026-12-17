@@ -1,0 +1,98 @@
+basePath: /
+definitions:
+  channelwatch.Data:
+    properties:
+      channels:
+        items:
+          type: string
+        type: array
+      cleanupFrame:
+        items:
+          type: integer
+        type: array
+      frame:
+        items:
+          type: integer
+        type: array
+      permanent:
+        description: When Permanent is true the caller must not retry; if it is missing,
+          the end is treated as retryable (the safe side).
+        type: boolean
+      reason:
+        type: string
+      type:
+        type: string
+    type: object
+  channelwatch.Record:
+    properties:
+      code:
+        type: integer
+      data:
+        $ref: '#/definitions/channelwatch.Data'
+    type: object
+  channelwatch.Request:
+    properties:
+      pubkey:
+        type: string
+      subId:
+        type: string
+    type: object
+info:
+  contact:
+    email: dev@example.com
+    name: API Support
+  description: Mosavi Channel Service API documentation
+  license:
+    name: AGPL-3.0
+    url: https://www.gnu.org/licenses/agpl-3.0.html
+  termsOfService: http://swagger.io/terms/
+  title: Mosavi Channel Service API
+  version: "1.0"
+paths:
+  /internal/v1/channel-subscriptions/watch:
+    post:
+      consumes:
+      - application/json
+      parameters:
+      - description: pubkey and subId of the authenticated connection
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/channelwatch.Request'
+      produces:
+      - application/x-ndjson
+      responses:
+        "200":
+          description: Outputs ready/frame/heartbeat/end line by line
+          schema:
+            $ref: '#/definitions/channelwatch.Record'
+        "400":
+          description: Invalid input, do not retry
+          schema:
+            additionalProperties: true
+            type: object
+        "422":
+          description: Channel set exceeds the protocol's single-line limit, do not
+            retry
+          schema:
+            additionalProperties: true
+            type: object
+        "429":
+          description: Instance or per-user subscription capacity is full
+          schema:
+            additionalProperties: true
+            type: object
+        "503":
+          description: Query failed, the service stopped the stream, or the subscription
+            capability is disabled
+          schema:
+            additionalProperties: true
+            type: object
+      summary: Observe the current user's channel subscriptions
+      tags:
+      - ChannelSubscriptions
+schemes:
+- http
+- https
+swagger: "2.0"

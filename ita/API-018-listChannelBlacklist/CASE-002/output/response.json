@@ -1,0 +1,21 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "list": [
+      {
+        "pubkey": "1111111111111111111111111111111111111111111111111111111111111111",
+        "name": "Blacklisted User 1",
+        "avatar": "https://avatar.mosavi.test/1.png"
+      },
+      {
+        "pubkey": "2222222222222222222222222222222222222222222222222222222222222222",
+        "name": "Blacklisted User 2",
+        "avatar": "https://avatar.mosavi.test/2.png"
+      }
+    ],
+    "limit": 20,
+    "hasMore": false,
+    "nextCursor": null
+  }
+}

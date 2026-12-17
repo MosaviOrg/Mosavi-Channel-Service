@@ -1,0 +1,1 @@
+-- E2E: CreateChannel→InviteMembers×10(1000)→ChannelMemberList, no preset tables

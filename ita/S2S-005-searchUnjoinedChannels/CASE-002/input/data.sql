@@ -1,0 +1,1 @@
+-- no seed (missing pubkey query, the controller entry returns 7404 directly, DB is not queried)

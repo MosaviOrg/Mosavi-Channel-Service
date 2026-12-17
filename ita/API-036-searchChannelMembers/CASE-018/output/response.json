@@ -1,0 +1,30 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "page": 1,
+    "pageSize": 20,
+    "hasMore": false,
+    "list": [
+      {
+        "pubkey": "1111111111111111111111111111111111111111111111111111111111111111",
+        "role": "member",
+        "isHidden": false,
+        "alias": "a_c",
+        "name": "Bob",
+        "avatar": "av_b",
+        "matchedHighlights": [
+          {
+            "field": "alias",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

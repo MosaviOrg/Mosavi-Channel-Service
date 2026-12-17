@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "channelId": "6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2",
+    "name": "Photography Lovers",
+    "description": "Share photography work and tips",
+    "avatar": "https://cdn.example.com/avatars/ch-1.png",
+    "announcement": "",
+    "memberCount": 1,
+    "publicSearchEnabled": true,
+    "allMuted": false,
+    "disbanded": false,
+    "createdAt": 1714046400000,
+    "updatedAt": 1714046400000,
+    "linkCode": "abc123abcd"
+  },
+  "memberList": [
+    {
+      "channelId": "6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2",
+      "pubkey": "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51",
+      "role": "owner",
+      "isHidden": false,
+      "joinedAt": 1714046400000,
+      "alias": "",
+      "updatedAt": 1714046400000,
+      "name": "Tomoko Sato",
+      "avatar": "https://cdn.example.com/avatar/tomoko.png"
+    }
+  ]
+}

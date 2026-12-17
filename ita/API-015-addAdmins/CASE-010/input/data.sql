@@ -1,0 +1,1 @@
+-- no seed (channel not preset -> GetActiveChannel returns nil -> 7603)

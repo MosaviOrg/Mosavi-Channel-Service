@@ -1,0 +1,30 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "page": 1,
+    "pageSize": 20,
+    "hasMore": false,
+    "list": [
+      {
+        "pubkey": "4444444444444444444444444444444444444444444444444444444444444444",
+        "role": "member",
+        "isHidden": true,
+        "alias": "ghost",
+        "name": "Bo",
+        "avatar": "av_h",
+        "matchedHighlights": [
+          {
+            "field": "alias",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

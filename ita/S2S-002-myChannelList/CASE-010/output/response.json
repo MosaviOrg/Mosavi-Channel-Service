@@ -1,0 +1,49 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "page": 1,
+    "pageSize": 20,
+    "hasMore": false,
+    "maxUpdatedAt": 1724000000000,
+    "metadataList": [],
+    "memberList": [
+      {
+        "channelId": "6006600660066006600660066006600660066006600660066006600660066006",
+        "pubkey": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "role": "member",
+        "isHidden": false,
+        "joinedAt": 1718000000000,
+        "alias": "",
+        "updatedAt": 1721000000000,
+        "name": "",
+        "avatar": "",
+        "state": "joined"
+      },
+      {
+        "channelId": "6006600660066006600660066006600660066006600660066006600660066006",
+        "pubkey": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "role": "member",
+        "isHidden": false,
+        "joinedAt": 1718000000000,
+        "alias": "",
+        "updatedAt": 1722000000000,
+        "name": "",
+        "avatar": "",
+        "state": "joined"
+      },
+      {
+        "channelId": "6006600660066006600660066006600660066006600660066006600660066006",
+        "pubkey": "9999999999999999999999999999999999999999999999999999999999999999",
+        "role": "member",
+        "isHidden": false,
+        "joinedAt": 1718000000000,
+        "alias": "",
+        "updatedAt": 1723000000000,
+        "name": "",
+        "avatar": "",
+        "state": "joined"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+-- Initial data: one channel already exists, the caller is the channel owner,
+-- The channel has a channel_transfers row created by [API-005] with status='pending', expires_at>now (to_pubkey=receiver, receiver is in the channel)
+INSERT INTO channels (id, name, description, avatar_url, announcement, owner_pubkey)
+VALUES ('6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2', 'Photography Lovers', 'Share photography work and tips', 'https://cdn.example.com/avatars/ch-1.png', '', '2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51');
+INSERT INTO channel_members (channel_id, pubkey, channel_seq, is_hidden)
+VALUES ('6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2', '2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51', 1, FALSE);
+INSERT INTO channel_members (channel_id, pubkey, channel_seq, is_hidden)
+VALUES ('6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2', 'a1c92ccfc6a049ef670fa170daba3c5b82b5c019a26c2d1cce6940eb198b7983', 2, FALSE);
+INSERT INTO channel_member_traits (channel_id, pubkey, trait_category, trait_type, trait_level, operator_pubkey)
+VALUES ('6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2', '2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51', 'role', 'owner', 0, '2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51');
+INSERT INTO channel_member_traits (channel_id, pubkey, trait_category, trait_type, trait_level, operator_pubkey)
+VALUES ('6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2', 'a1c92ccfc6a049ef670fa170daba3c5b82b5c019a26c2d1cce6940eb198b7983', 'role', 'member', 2, '2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51');
+INSERT INTO channel_transfers (id, transfer_id, channel_id, from_pubkey, to_pubkey, status, expires_at, resolved_at)
+VALUES (100, '00000000-0000-4000-8000-000000000100', '6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2', '2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51', 'a1c92ccfc6a049ef670fa170daba3c5b82b5c019a26c2d1cce6940eb198b7983', 'pending', NOW() + INTERVAL '7 days', NULL);
+-- Notification seed: the pending owner_transfer notifications for both sides written when API-005 was initiated (applyId same as the pending transfer above)
+INSERT INTO channel_notifications (notice_id, channel_id, pubkey, notice_type, content, status_info, created_at)
+VALUES ('aaaaaaaa-0000-4000-8000-000000000100', '6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2', 'a1c92ccfc6a049ef670fa170daba3c5b82b5c019a26c2d1cce6940eb198b7983', 'owner_transfer', '{"channelId":"6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2","applyId":"00000000-0000-4000-8000-000000000100","fromOwnerPubkey":"2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51","toOwnerPubkey":"a1c92ccfc6a049ef670fa170daba3c5b82b5c019a26c2d1cce6940eb198b7983","status":"pending","createdAt":1700000000000,"expiredAt":1700604800000}'::jsonb, '{"status":"pending","resolvedAt":0}'::jsonb, 1700000000000);
+INSERT INTO channel_notifications (notice_id, channel_id, pubkey, notice_type, content, status_info, created_at)
+VALUES ('bbbbbbbb-0000-4000-8000-000000000100', '6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2', '2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51', 'owner_transfer', '{"channelId":"6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2","applyId":"00000000-0000-4000-8000-000000000100","fromOwnerPubkey":"2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51","toOwnerPubkey":"a1c92ccfc6a049ef670fa170daba3c5b82b5c019a26c2d1cce6940eb198b7983","status":"pending","createdAt":1700000000000,"expiredAt":1700604800000}'::jsonb, '{"status":"pending","resolvedAt":0}'::jsonb, 1700000000000);

@@ -1,0 +1,6 @@
+{
+  "_note": "Placeholder: the assertions of this E2E case are done inline in the test function (LookupJSONValue) and this file is not read by AssertResponseBody; the fields below only illustrate the structure and their values do not represent real output.",
+  "code": 0,
+  "msg": "Success",
+  "data": { "memberList": [], "limit": 1000, "hasMore": true, "nextCursor": null }
+}

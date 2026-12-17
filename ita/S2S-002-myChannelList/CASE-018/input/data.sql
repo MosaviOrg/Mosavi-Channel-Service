@@ -1,0 +1,1 @@
+-- CASE-018 (page=0 -> 7400): *int pointer binding min=1, passing 0 triggers validation failure, DB is not queried, no seed.

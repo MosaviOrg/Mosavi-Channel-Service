@@ -1,0 +1,1 @@
+-- E2E: DB assertions are done inline in the test function (channel_blacklist rows, channel_members.left_at), result.sql is not read

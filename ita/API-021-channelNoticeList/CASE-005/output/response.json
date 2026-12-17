@@ -1,0 +1,39 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "unreadCount": 0,
+    "notices": [
+      {
+        "noticeId": "notice-20260520-001",
+        "noticeType": "owner_transfer",
+        "content": {
+          "channelId": "6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2",
+          "applyId": "c-apply-20260520-001",
+          "fromOwnerPubkey": "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51",
+          "fromName": "A Owner",
+          "toOwnerPubkey": "a1c92ccfc6a049ef670fa170daba3c5b82b5c019a26c2d1cce6940eb198b7983",
+          "toName": "",
+          "status": "pending",
+          "createdAt": 1774239600000,
+          "expiredAt": 1774243200000
+        }
+      },
+      {
+        "noticeId": "notice-20260520-002",
+        "noticeType": "owner_transfer",
+        "content": {
+          "channelId": "7a510f96d5e537add7f438eb0870910b779da399adf217a77615316ed39951dc",
+          "applyId": "c-apply-20260520-002",
+          "fromOwnerPubkey": "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51",
+          "fromName": "Zhang San",
+          "toOwnerPubkey": "a1c92ccfc6a049ef670fa170daba3c5b82b5c019a26c2d1cce6940eb198b7983",
+          "toName": "",
+          "status": "pending",
+          "createdAt": 1774239500000,
+          "expiredAt": 1774243100000
+        }
+      }
+    ]
+  }
+}

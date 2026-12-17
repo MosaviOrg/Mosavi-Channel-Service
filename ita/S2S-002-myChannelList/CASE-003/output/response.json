@@ -1,0 +1,52 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "page": 1,
+    "pageSize": 20,
+    "hasMore": false,
+    "maxUpdatedAt": 1715000000000,
+    "metadataList": [
+      {
+        "channelId": "aa76c0d4dbec0d94f350c9d736e9e9106e7403d19e83c70c14b58792f23b46ee",
+        "name": "Regular Member Channel",
+        "description": "",
+        "avatar": "",
+        "announcement": "",
+        "memberCount": 2,
+        "publicSearchEnabled": true,
+        "allMuted": false,
+        "disbanded": false,
+        "createdAt": 1714000000000,
+        "updatedAt": 1715000000000,
+        "linkCode": "ch_case003aaaaa"
+      }
+    ],
+    "memberList": [
+      {
+        "channelId": "aa76c0d4dbec0d94f350c9d736e9e9106e7403d19e83c70c14b58792f23b46ee",
+        "pubkey": "b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0",
+        "role": "owner",
+        "isHidden": false,
+        "joinedAt": 1714000000000,
+        "alias": "",
+        "updatedAt": 1714000000000,
+        "name": "",
+        "avatar": "",
+        "state": "joined"
+      },
+      {
+        "channelId": "aa76c0d4dbec0d94f350c9d736e9e9106e7403d19e83c70c14b58792f23b46ee",
+        "pubkey": "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51",
+        "role": "member",
+        "isHidden": false,
+        "joinedAt": 1714500000000,
+        "alias": "",
+        "updatedAt": 1714500000000,
+        "name": "",
+        "avatar": "",
+        "state": "joined"
+      }
+    ]
+  }
+}

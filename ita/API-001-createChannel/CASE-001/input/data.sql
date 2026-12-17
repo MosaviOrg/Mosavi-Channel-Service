@@ -1,0 +1,3 @@
+-- Initial data: system config exists
+-- system_config(id=1) is guaranteed by the schema migration seed, this CASE does not seed it again
+-- no seed

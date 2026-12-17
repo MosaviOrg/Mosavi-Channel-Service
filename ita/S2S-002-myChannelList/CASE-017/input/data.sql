@@ -1,0 +1,1 @@
+-- CASE-017 (negative since -> 7400): binding min=0, intercepted by controller validation, DB is not queried, no seed.

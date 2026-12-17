@@ -1,0 +1,12 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "page": 1,
+    "pageSize": 20,
+    "hasMore": false,
+    "maxUpdatedAt": 1720000040000,
+    "metadataList": [],
+    "memberList": []
+  }
+}

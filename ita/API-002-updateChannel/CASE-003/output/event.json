@@ -1,0 +1,11 @@
+{
+  "id": "7a2d73ff49e055c996298645dd068bf454d2f778104edd2dce4dae6f0f913d10",
+  "pubkey": "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51",
+  "created_at": 1735689600,
+  "kind": 1,
+  "tags": [
+    ["p", "6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2"]
+  ],
+  "content": "Weekly Sunday work review",
+  "sig": "8d67f0787ed1586e1d4c015bfd0978b4b10d6b99bafda38648ddc4c2026836ae2edc4143f648eed4b261e0884629d058ee6c8da20d8bb5705b10a30de051577b"
+}

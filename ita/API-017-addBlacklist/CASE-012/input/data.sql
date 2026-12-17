@@ -1,0 +1,2 @@
+-- service-mock CASE (mock channels locked liveness check returns empty / deleted_at non-null -> 7603): does not take the integration path
+-- no seed

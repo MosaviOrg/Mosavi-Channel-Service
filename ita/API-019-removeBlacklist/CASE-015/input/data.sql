@@ -1,0 +1,1 @@
+-- E2E: built step by step via APIs (CreateChannel→InviteMembers→AddBlacklist→…→RemoveBlacklist), no preset tables

@@ -1,0 +1,1 @@
+-- no seed (announcement is non-empty but eventList is missing -> the conditional-required validation fails, short-circuits before the DB)

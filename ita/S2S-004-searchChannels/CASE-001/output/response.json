@@ -1,0 +1,25 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "unjoinedChannelList": [
+      {
+        "channelId": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "name": "Mosavi Product",
+        "avatar": "https://cdn.example.com/channel/mosavi-product.png",
+        "memberCount": 2,
+        "matchedHighlights": [
+          {
+            "field": "name",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "succeeded": [],
+    "failed": [
+      {
+        "pubkey": "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51",
+        "reason": "self"
+      }
+    ]
+  }
+}

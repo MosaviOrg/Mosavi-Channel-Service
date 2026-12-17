@@ -1,0 +1,39 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "page": 1,
+    "pageSize": 20,
+    "hasMore": false,
+    "list": [
+      {
+        "pubkey": "1111111111111111111111111111111111111111111111111111111111111111",
+        "role": "member",
+        "isHidden": false,
+        "alias": "tom",
+        "name": "Tommy",
+        "avatar": "av_m1",
+        "matchedHighlights": [
+          {
+            "field": "alias",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 3
+              }
+            ]
+          },
+          {
+            "field": "name",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

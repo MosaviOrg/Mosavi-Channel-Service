@@ -1,0 +1,17 @@
+{
+  "name": "New name",
+  "announcement": "Announcement content",
+  "eventList": [
+    {
+      "id": "3d477547fd851a0e2642e7851ae097723f08a19f09a1e51492600970d62f07f9",
+      "pubkey": "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51",
+      "created_at": 1735689600,
+      "kind": 1,
+      "tags": [
+        ["p", "6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2"]
+      ],
+      "content": "Announcement content",
+      "sig": "8dbe3e072dae89ebb339382a93a116a691689c4b401101cecb12ddc82837ff0ebfe63ef0a7da86f2785179061be7217a034b834354950f9c10b3e0a2725e3fac"
+    }
+  ]
+}

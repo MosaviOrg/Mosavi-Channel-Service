@@ -1,0 +1,2 @@
+-- Initial data: none (channelId points to a nonexistent channel, the DB has no channels / channel_members rows at all)
+-- no seed

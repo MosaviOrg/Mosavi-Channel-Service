@@ -1,0 +1,17 @@
+-- channels: both name and is_muted updated, description / avatar_url keep the seed original values
+SELECT 'New name'                                        AS expect_name,
+       'Share photography work and tips'                            AS expect_description,
+       'https://cdn.example.com/avatars/ch-1.png'      AS expect_avatar_url,
+       TRUE                                          AS expect_is_muted
+  FROM channels
+ WHERE id = '${channelId}'
+   AND deleted_at IS NULL;
+
+-- channel_audit_logs: one audit row written for the owner caller
+SELECT '${callerPubkey}'                  AS expect_operator_pubkey,
+       '${channelId}'                     AS expect_channel_id,
+       'PUT /v1/channels/{channelId}'     AS expect_api_path
+  FROM channel_audit_logs
+ WHERE operator_pubkey = '${callerPubkey}'
+   AND channel_id = '${channelId}'
+   AND api_path = '${apiPath}';

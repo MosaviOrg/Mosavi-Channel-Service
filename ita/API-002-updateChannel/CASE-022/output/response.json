@@ -1,0 +1,44 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "metadata": {
+      "channelId": "6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2",
+      "name": "Photography Lovers",
+      "description": "Share photography work and tips",
+      "avatar": "https://cdn.example.com/avatars/ch-1.png",
+      "announcement": "",
+      "memberCount": 2,
+      "publicSearchEnabled": true,
+      "allMuted": false,
+      "disbanded": false,
+      "createdAt": 1714046400000,
+      "updatedAt": 1715000000000,
+      "linkCode": "ch_ac3ad00ff01a"
+    },
+    "memberList": [
+      {
+        "channelId": "6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2",
+        "pubkey": "2f3758f2ab393e8b53f6d60f0eebdaea1943d3145f6abf7bf397bf54b234fd51",
+        "role": "owner",
+        "isHidden": false,
+        "joinedAt": 1714046400000,
+        "alias": "Channel Owner",
+        "updatedAt": 1714046400000,
+        "name": "Tomoko Sato",
+        "avatar": "https://cdn.example.com/avatar/tomoko.png"
+      },
+      {
+        "channelId": "6699dcbecb22cfacf488e948c9139c971ccf7a6e496dbd3588ae22f09a9216e2",
+        "pubkey": "a1c92ccfc6a049ef670fa170daba3c5b82b5c019a26c2d1cce6940eb198b7983",
+        "role": "admin",
+        "isHidden": false,
+        "joinedAt": 1714046500000,
+        "alias": "Administrator",
+        "updatedAt": 1714900000000,
+        "name": "",
+        "avatar": ""
+      }
+    ]
+  }
+}

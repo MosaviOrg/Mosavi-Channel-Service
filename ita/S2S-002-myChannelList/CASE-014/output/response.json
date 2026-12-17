@@ -1,0 +1,40 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "page": 1,
+    "pageSize": 20,
+    "hasMore": false,
+    "maxUpdatedAt": 1720000020000,
+    "metadataList": [
+      {
+        "channelId": "d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1",
+        "name": "Changed Channel",
+        "description": "",
+        "avatar": "",
+        "announcement": "",
+        "memberCount": 3,
+        "publicSearchEnabled": true,
+        "allMuted": false,
+        "disbanded": false,
+        "createdAt": 1718000000000,
+        "updatedAt": 1720000010000,
+        "linkCode": ""
+      }
+    ],
+    "memberList": [
+      {
+        "channelId": "d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1",
+        "pubkey": "e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1",
+        "role": "admin",
+        "isHidden": false,
+        "joinedAt": 1718000000000,
+        "alias": "",
+        "updatedAt": 1720000020000,
+        "name": "",
+        "avatar": "",
+        "state": "joined"
+      }
+    ]
+  }
+}

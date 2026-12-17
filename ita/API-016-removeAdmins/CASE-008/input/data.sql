@@ -1,0 +1,1 @@
+-- no seed (channel not preset -> GetActiveChannelByIDWithLockTx returns nil -> 7603)

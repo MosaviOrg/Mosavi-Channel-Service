@@ -1,0 +1,10 @@
+{
+  "code": 0,
+  "msg": "Success",
+  "data": {
+    "memberList": [],
+    "limit": 20,
+    "hasMore": false,
+    "nextCursor": null
+  }
+}

@@ -1,0 +1,3 @@
+INSERT INTO channels (id, name, description, avatar_url, announcement, owner_pubkey, is_muted, is_searchable) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', '', '', '', '', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', false, false);
+INSERT INTO channel_members (channel_id, pubkey, channel_seq, is_hidden, alias) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 1, false, 'owner');
+INSERT INTO channel_members (channel_id, pubkey, channel_seq, is_hidden, alias) VALUES ('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', '2222222222222222222222222222222222222222222222222222222222222222', 2, false, 'member2');
